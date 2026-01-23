@@ -1,11 +1,5 @@
 /*
-    BODYCRAFT - FITNESS TRAINER LANDING PAGE
-    Interaction Script
-    
-    Handles:
-    - Mobile Menu Toggle
-    - Smooth Scroll
-    - Header hide/show on scroll (smart navbar)
+    BODYCRAFT - FITNESS TRAINER
 */
 
 document.addEventListener('DOMContentLoaded', () => {
